@@ -2,11 +2,11 @@ import SlateClient from "./SlateClient";
 
 export const metadata = {
   title: "On the Slate | Film Portfolio",
-  description: "Explore Dreamsum Studios' current and upcoming film projects: Goodbye Sunshine (Cannes-selected), City in Flames, Supper's Off, A Spell in Greece, and An Irish Heart.",
+  description: "Explore Dreamsum Studios' current and upcoming film projects: City in Flames, Supper's Off, A Spell in Greece, and An Irish Heart.",
   openGraph: {
     title: "On the Slate | Dreamsum Studios Film Portfolio",
     description: "Current and upcoming projects from Dreamsum Studios — compelling stories that inspire, inform and entertain. Seeking investors and co-producers.",
-    images: [{ url: "/goodbyesun.png", alt: "Goodbye Sunshine - Cannes Selected Short Film" }],
+    images: [{ url: "/Cityflames.jpg", alt: "City in Flames - Historical Drama Feature" }],
     url: "https://www.dreamsumproductions.co.uk/slate",
   },
 };
@@ -23,11 +23,10 @@ export default function OnTheSlatePage() {
             "name": "Dreamsum Studios Film Portfolio",
             "description": "Current and upcoming film projects from Dreamsum Studios",
             "itemListElement": [
-              { "@type": "ListItem", "position": 1, "name": "Goodbye Sunshine", "url": "https://www.dreamsumproductions.co.uk/slate/goodbye-sunshine" },
-              { "@type": "ListItem", "position": 2, "name": "City in Flames", "url": "https://www.dreamsumproductions.co.uk/slate/city-in-flames" },
-              { "@type": "ListItem", "position": 3, "name": "Supper's Off", "url": "https://www.dreamsumproductions.co.uk/slate/suppers-off" },
-              { "@type": "ListItem", "position": 4, "name": "A Spell in Greece", "url": "https://www.dreamsumproductions.co.uk/slate/spell-in-greece" },
-              { "@type": "ListItem", "position": 5, "name": "An Irish Heart", "url": "https://www.dreamsumproductions.co.uk/slate/an-irish-heart" }
+              { "@type": "ListItem", "position": 1, "name": "City in Flames", "url": "https://www.dreamsumproductions.co.uk/slate/city-in-flames" },
+              { "@type": "ListItem", "position": 2, "name": "Supper's Off", "url": "https://www.dreamsumproductions.co.uk/slate/suppers-off" },
+              { "@type": "ListItem", "position": 3, "name": "A Spell in Greece", "url": "https://www.dreamsumproductions.co.uk/slate/spell-in-greece" },
+              { "@type": "ListItem", "position": 4, "name": "An Irish Heart", "url": "https://www.dreamsumproductions.co.uk/slate/an-irish-heart" }
             ]
           })
         }}

@@ -33,19 +33,6 @@ export default function SlateClient() {
 
     const projects = [
         {
-            id: 1,
-            title: "Goodbye Sunshine",
-            subtitle: "Cannes Selected Short Film",
-            status: "Produced",
-            image: "/goodbyesun.png",
-            description: "A powerful short film about knife-crime, seen through the harrowing prism of a mother's grief.",
-            year: "2024",
-            type: "Short Film",
-            director: "Ufuk Gokkaya",
-            role: "Writer, Producer",
-            achievement: "Cannes Indie Shorts Festival Selected"
-        },
-        {
             id: 2,
             title: "City in Flames",
             subtitle: "Historical Drama Feature",
@@ -98,7 +85,6 @@ export default function SlateClient() {
     const handleProjectClick = (projectTitle) => {
         const urlTitle = projectTitle.toLowerCase().replace(/[^a-z0-9]/g, '-').replace(/-+/g, '-').replace(/^-|-$/g, '');
         const projectRoutes = {
-            'goodbye-sunshine': '/slate/goodbye-sunshine',
             'city-in-flames': '/slate/city-in-flames',
             'supper-s-off': '/slate/suppers-off',
             'a-spell-in-greece': '/slate/spell-in-greece',

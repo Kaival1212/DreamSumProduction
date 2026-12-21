@@ -192,13 +192,13 @@ export default function GoodbyeSunshineClient() {
                     variants={fadeInUp}
                 >
                     <motion.button
-                        onClick={() => router.push('/slate')}
+                        onClick={() => router.push('/produced')}
                         className="px-10 py-4 bg-yellow-600 text-white rounded-lg font-medium text-lg hover:bg-yellow-700 transition-colors shadow-lg"
                         whileHover={{ scale: 1.05 }}
                         whileTap={{ scale: 0.95 }}
-                        aria-label="Return to main film portfolio"
+                        aria-label="Return to Produced films"
                     >
-                        ← Back to On the Slate
+                        ← Back to Produced
                     </motion.button>
                 </motion.div>
 
