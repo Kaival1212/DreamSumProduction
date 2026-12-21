@@ -56,6 +56,13 @@ export default function Header() {
                 On the slate
               </a>
               <a
+                href="/produced"
+                onClick={() => handleNavClick("Produced", "/produced")}
+                className="text-sm font-medium tracking-wide text-gray-600 hover:text-amber-700 transition-colors"
+              >
+                Produced
+              </a>
+              <a
                 href="/reviews"
                 onClick={() => handleNavClick("Reviews & Testimonials", "/reviews")}
                 className="text-sm font-medium tracking-wide text-gray-600 hover:text-amber-700 transition-colors"
@@ -116,6 +123,13 @@ export default function Header() {
                   className="text-base font-medium tracking-wide text-gray-600 hover:text-amber-700 transition-colors py-2 border-b border-gray-200 last:border-b-0"
                 >
                   On the slate
+                </a>
+                <a
+                  href="/produced"
+                  onClick={() => { closeMobileMenu(); handleNavClick("Produced", "/produced"); }}
+                  className="text-base font-medium tracking-wide text-gray-600 hover:text-amber-700 transition-colors py-2 border-b border-gray-200 last:border-b-0"
+                >
+                  Produced
                 </a>
                 <a
                   href="/reviews"
