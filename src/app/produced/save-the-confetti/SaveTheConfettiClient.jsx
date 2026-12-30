@@ -122,7 +122,7 @@ export default function SaveTheConfettiClient() {
                                 </p>
                                 <p>
                                     When Jamie goes to Italy to help his Nonna, Maria has space to think.
-                                    And when Freddie, a laid-back Irish musician with big dreams knocks at
+                                    And when Freddie, a handsome Irish musician with big dreams knocks at
                                     Maria&apos;s door, she&apos;s drawn to his laid back confidence and free
                                     spirit.
                                 </p>

@@ -54,7 +54,7 @@ export default function ProducedClient() {
             description: "A proof-of-concept short, based on An Irish Heart — Maria is torn between stability with her fiancé Jamie and the thrill of risk with free-spirited Freddie.",
             year: "2026",
             type: "Short Film",
-            role: "Writer, Producer",
+            role: "Director,Writer,Producer",
             achievement: "Proof-of-concept film for An Irish Heart",
             route: "/produced/save-the-confetti",
         },
